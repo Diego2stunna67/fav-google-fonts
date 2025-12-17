@@ -1,0 +1,19 @@
+body {
+    background: #0022ff;
+background: linear-gradient(217deg, rgba(0, 34, 255, 1) 0%, rgba(255, 0, 255, 1) 50%, rgba(125, 0, 235, 1) 96%);
+}
+.rock-salt {
+    font-family: 'Rock Salt', cursive;
+}
+.macondo-regular {
+    font-family: 'Macondo', cursive;
+}
+.bangers-regular {
+    font-family: 'Bangers', cursive;
+}
+.bebas-neue-regular {
+    font-family: 'Bebas Neue', cursive;
+}
+.cardo-italic {
+    font-family: 'Cardo', italic;
+}
